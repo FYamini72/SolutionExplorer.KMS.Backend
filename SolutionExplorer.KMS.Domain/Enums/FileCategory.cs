@@ -20,6 +20,11 @@
         /// <summary>
         /// امضا
         /// </summary>
-        UserSignature
+        UserSignature,
+
+        /// <summary>
+        /// پیوست محصول
+        /// </summary>
+        ProductAttachment
     }
 }

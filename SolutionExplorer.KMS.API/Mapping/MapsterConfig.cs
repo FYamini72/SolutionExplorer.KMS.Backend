@@ -298,6 +298,15 @@ namespace SolutionExplorer.KMS.API.Mapping
                 )
                 ;
 
+            TypeAdapterConfig<Product, ProductDisplayDto>
+                .NewConfig()
+                .Map
+                (
+                    destination => destination.AttachmentFileName,
+                    source => (source.AttachmentFile != null ? source.AttachmentFile.FileName : "").Trim()
+                )
+                ;
+
         }
     }
 }
